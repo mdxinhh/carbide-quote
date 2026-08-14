@@ -1,0 +1,6 @@
+{
+  "name": "Carbide Drill Bits Commercial Poster & Quotation Tool",
+  "description": "Multi-functional Carbide Drill Bits commercial quotation calculator, tiered pricing chart, and mobile-ready poster generator for instant customer messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
